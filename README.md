@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "What the mind can conceive and believe, and the heart desire, you can achieve. - Norman Vincent Peale"
+    "Changing minds is harder than finding people who already agree. - Jack Butcher"
   </blockquote>
   <hr>
   <div>
