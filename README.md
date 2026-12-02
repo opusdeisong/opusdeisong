@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Changing minds is harder than finding people who already agree. - Jack Butcher"
+    "Hold yourself responsible for a higher standard than anybody else expects of you. - Henry Ward Beecher"
   </blockquote>
   <hr>
   <div>
