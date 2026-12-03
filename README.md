@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Hold yourself responsible for a higher standard than anybody else expects of you. - Henry Ward Beecher"
+    "Choose a job you love, and you will never have to work a day in your life. - Confucius"
   </blockquote>
   <hr>
   <div>
