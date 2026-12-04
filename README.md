@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Choose a job you love, and you will never have to work a day in your life. - Confucius"
+    "When you reach the end of your rope, tie a knot in it and hang on. - Franklin D. Roosevelt"
   </blockquote>
   <hr>
   <div>
