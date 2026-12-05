@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "When you reach the end of your rope, tie a knot in it and hang on. - Franklin D. Roosevelt"
+    "Only the hand that erases can write the true thing. - Meister Eckhart"
   </blockquote>
   <hr>
   <div>
