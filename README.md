@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Only the hand that erases can write the true thing. - Meister Eckhart"
+    "Be kind, for everyone you meet is fighting a harder battle. - Plato"
   </blockquote>
   <hr>
   <div>
