@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Be kind, for everyone you meet is fighting a harder battle. - Plato"
+    "Humor isn't for everyone. It's only for people who want to have fun, enjoy life, and feel alive. - Anne Wilson Schaef"
   </blockquote>
   <hr>
   <div>
