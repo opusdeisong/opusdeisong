@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Humor isn't for everyone. It's only for people who want to have fun, enjoy life, and feel alive. - Anne Wilson Schaef"
+    "Absorb what is useful, discard what is not, add what is uniquely your own. - Bruce Lee"
   </blockquote>
   <hr>
   <div>
