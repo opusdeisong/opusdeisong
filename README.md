@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Absorb what is useful, discard what is not, add what is uniquely your own. - Bruce Lee"
+    "Time heals what reason cannot. - Seneca"
   </blockquote>
   <hr>
   <div>
