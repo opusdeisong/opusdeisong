@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Time heals what reason cannot. - Seneca"
+    "Live your life and forget your age. - Norman Vincent Peale"
   </blockquote>
   <hr>
   <div>
