@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Live your life and forget your age. - Norman Vincent Peale"
+    "We cannot always do great things in life, but we can do small things with great love. - Dan Millman"
   </blockquote>
   <hr>
   <div>
