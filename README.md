@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "We cannot always do great things in life, but we can do small things with great love. - Dan Millman"
+    "Life must be a constant education; one must learn everything, from speaking to dying. - Gustave Flaubert"
   </blockquote>
   <hr>
   <div>
