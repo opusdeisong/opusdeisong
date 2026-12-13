@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Life must be a constant education; one must learn everything, from speaking to dying. - Gustave Flaubert"
+    "The more you praise and celebrate your life, the more there is in life to celebrate. - Oprah Winfrey"
   </blockquote>
   <hr>
   <div>
