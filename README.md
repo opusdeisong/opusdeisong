@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "The more you praise and celebrate your life, the more there is in life to celebrate. - Oprah Winfrey"
+    "To be of use to the world is the only way to be happy. - Hans Christian Andersen"
   </blockquote>
   <hr>
   <div>
