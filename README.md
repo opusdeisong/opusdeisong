@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "To be of use to the world is the only way to be happy. - Hans Christian Andersen"
+    "Quiet people have the loudest minds. - Stephen King"
   </blockquote>
   <hr>
   <div>
