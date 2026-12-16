@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Quiet people have the loudest minds. - Stephen King"
+    "No snowflake ever falls in the wrong place. - Zen Proverb"
   </blockquote>
   <hr>
   <div>
