@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "No snowflake ever falls in the wrong place. - Zen Proverb"
+    "The wisdom of life consists in the elimination of the nonessentials. - Lin Yutang"
   </blockquote>
   <hr>
   <div>
