@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "The wisdom of life consists in the elimination of the nonessentials. - Lin Yutang"
+    "Very little is needed to make a happy life; it is all within yourself, in your way of thinking. - Marcus Aurelius"
   </blockquote>
   <hr>
   <div>
