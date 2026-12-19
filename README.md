@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Very little is needed to make a happy life; it is all within yourself, in your way of thinking. - Marcus Aurelius"
+    "Everything you can imagine is real. - Pablo Picasso"
   </blockquote>
   <hr>
   <div>
