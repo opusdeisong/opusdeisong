@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "People are weird. When we find someone with weirdness that is compatible with ours, we team up and call it love. - Dr. Seuss"
+    "There are more quarrels smothered by just shutting your mouth, and holding it shut, than by all the wisdom in the world. - Henry Ward Beecher"
   </blockquote>
   <hr>
   <div>
