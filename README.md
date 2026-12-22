@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "There are more quarrels smothered by just shutting your mouth, and holding it shut, than by all the wisdom in the world. - Henry Ward Beecher"
+    "You can calculate the worth of a man by the number of his enemies. - Gustave Flaubert"
   </blockquote>
   <hr>
   <div>
