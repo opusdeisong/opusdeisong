@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "You can calculate the worth of a man by the number of his enemies. - Gustave Flaubert"
+    "Better to live until you die. - Dan Millman"
   </blockquote>
   <hr>
   <div>
