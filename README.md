@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Do Something. If it works, do more of it. If it doesn't, do something else. - Franklin D. Roosevelt"
+    "The ability to observe without evaluating is the highest form of intelligence. - Jiddu Krishnamurti"
   </blockquote>
   <hr>
   <div>
