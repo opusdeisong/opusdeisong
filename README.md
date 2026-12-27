@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "The ability to observe without evaluating is the highest form of intelligence. - Jiddu Krishnamurti"
+    "In youth we run into difficulties. In old age difficulties run into us. - Beverly Sills"
   </blockquote>
   <hr>
   <div>
