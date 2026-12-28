@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "In youth we run into difficulties. In old age difficulties run into us. - Beverly Sills"
+    "A wise man makes his own decisions, but an ignorant man mindlessly follows the crowd. - Chinese Proverb"
   </blockquote>
   <hr>
   <div>
