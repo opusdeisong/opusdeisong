@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "A wise man makes his own decisions, but an ignorant man mindlessly follows the crowd. - Chinese Proverb"
+    "By words the mind is winged. - Aristophanes"
   </blockquote>
   <hr>
   <div>
