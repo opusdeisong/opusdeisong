@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "By words the mind is winged. - Aristophanes"
+    "A lie can travel half way around the world while the truth is putting on its shoes. - Mark Twain"
   </blockquote>
   <hr>
   <div>
