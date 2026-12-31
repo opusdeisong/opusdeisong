@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "A lie can travel half way around the world while the truth is putting on its shoes. - Mark Twain"
+    "It's the possibility of having a dream come true that makes life interesting. - Paulo Coelho"
   </blockquote>
   <hr>
   <div>
