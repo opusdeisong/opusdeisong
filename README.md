@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "It's the possibility of having a dream come true that makes life interesting. - Paulo Coelho"
+    "Everything has beauty but not everyone sees it. - Confucius"
   </blockquote>
   <hr>
   <div>
