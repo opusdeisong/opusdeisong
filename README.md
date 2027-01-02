@@ -8,7 +8,7 @@
 🔬 Research Interests: **AI Agents** · **Value Alignment** <hr>
 
   <blockquote>
-    "Everything has beauty but not everyone sees it. - Confucius"
+    "The busy man is never wise and the wise man is never busy. - Lin Yutang"
   </blockquote>
   <hr>
   <div>
